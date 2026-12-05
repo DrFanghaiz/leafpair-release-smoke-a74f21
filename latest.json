@@ -1,6 +1,16 @@
 {
-  "version": "0.0.0",
-  "build": "0000000000000000",
-  "publishedAt": "2025-01-01T00:00:00Z",
-  "purpose": "Disposable synthetic release smoke test"
+  "version": "0.0.2",
+  "build": "a74f210000000002",
+  "builtAt": "2025-02-01T00:00:00Z",
+  "platform": "win32-x64",
+  "transport": "http",
+  "nodeVersion": "24.15.0",
+  "packageLockSha256": "269a0740c5f70e27573acd55b314e96e3cca753a3e35c2024051f39c427d01fc",
+  "zipUrl": "https://github.com/DrFanghaiz/leafpair-release-smoke-a74f21/releases/download/v0.0.2/LeafPair-v0.0.2-windows-x64.zip",
+  "zipSha256": "1ea51b94b4eb4824f26c3d15b70f1ce75212c48257142a99887cdf1b3373761a",
+  "notes": {
+    "zh": "隔离发布测试，仅含合成文件。",
+    "en": "Isolated release smoke test. Synthetic files only."
+  },
+  "publishedAt": "2026-12-05T16:00:30Z"
 }
